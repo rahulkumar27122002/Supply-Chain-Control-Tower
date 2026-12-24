@@ -1,0 +1,235 @@
+Product Category,YearMonth,Units,Type
+Automotive Parts,2023-01,573,Actual
+Automotive Parts,2023-02,1138,Actual
+Automotive Parts,2023-03,612,Actual
+Automotive Parts,2023-04,1320,Actual
+Automotive Parts,2023-05,780,Actual
+Automotive Parts,2023-06,985,Actual
+Automotive Parts,2023-07,966,Actual
+Automotive Parts,2023-08,912,Actual
+Automotive Parts,2023-09,1206,Actual
+Automotive Parts,2023-10,1679,Actual
+Automotive Parts,2023-11,1424,Actual
+Automotive Parts,2023-12,1167,Actual
+Automotive Parts,2024-01,1035,Actual
+Automotive Parts,2024-02,693,Actual
+Automotive Parts,2024-03,1059,Actual
+Automotive Parts,2024-04,1078,Actual
+Automotive Parts,2024-05,1133,Actual
+Automotive Parts,2024-06,910,Actual
+Automotive Parts,2024-07,1143,Actual
+Automotive Parts,2024-08,1333,Actual
+Automotive Parts,2024-09,1463,Actual
+Automotive Parts,2024-10,997,Actual
+Automotive Parts,2024-11,1254,Actual
+Automotive Parts,2024-12,1336,Actual
+Automotive Parts,2025-01,841,Actual
+Automotive Parts,2025-02,646,Actual
+Automotive Parts,2025-03,960,Actual
+Automotive Parts,2025-04,1006,Actual
+Automotive Parts,2025-05,1056,Actual
+Automotive Parts,2025-06,1031,Actual
+Automotive Parts,2025-07,842,Actual
+Automotive Parts,2025-08,1036,Actual
+Automotive Parts,2025-09,950,Actual
+Automotive Parts,2025-10,1041,Actual
+Automotive Parts,2025-11,1216,Actual
+Automotive Parts,2025-12,1199,Actual
+Automotive Parts,2026-01,950,Forecast
+Automotive Parts,2026-02,853,Forecast
+Automotive Parts,2026-03,1028,Forecast
+Consumer Goods,2023-01,377,Actual
+Consumer Goods,2023-02,476,Actual
+Consumer Goods,2023-03,406,Actual
+Consumer Goods,2023-04,685,Actual
+Consumer Goods,2023-05,482,Actual
+Consumer Goods,2023-06,830,Actual
+Consumer Goods,2023-07,596,Actual
+Consumer Goods,2023-08,517,Actual
+Consumer Goods,2023-09,587,Actual
+Consumer Goods,2023-10,611,Actual
+Consumer Goods,2023-11,1008,Actual
+Consumer Goods,2023-12,935,Actual
+Consumer Goods,2024-01,639,Actual
+Consumer Goods,2024-02,351,Actual
+Consumer Goods,2024-03,798,Actual
+Consumer Goods,2024-04,788,Actual
+Consumer Goods,2024-05,614,Actual
+Consumer Goods,2024-06,747,Actual
+Consumer Goods,2024-07,740,Actual
+Consumer Goods,2024-08,744,Actual
+Consumer Goods,2024-09,843,Actual
+Consumer Goods,2024-10,1143,Actual
+Consumer Goods,2024-11,763,Actual
+Consumer Goods,2024-12,962,Actual
+Consumer Goods,2025-01,469,Actual
+Consumer Goods,2025-02,404,Actual
+Consumer Goods,2025-03,748,Actual
+Consumer Goods,2025-04,664,Actual
+Consumer Goods,2025-05,726,Actual
+Consumer Goods,2025-06,430,Actual
+Consumer Goods,2025-07,781,Actual
+Consumer Goods,2025-08,630,Actual
+Consumer Goods,2025-09,681,Actual
+Consumer Goods,2025-10,818,Actual
+Consumer Goods,2025-11,777,Actual
+Consumer Goods,2025-12,880,Actual
+Consumer Goods,2026-01,469,Forecast
+Consumer Goods,2026-02,404,Forecast
+Consumer Goods,2026-03,748,Forecast
+Electronics,2023-01,509,Actual
+Electronics,2023-02,788,Actual
+Electronics,2023-03,730,Actual
+Electronics,2023-04,692,Actual
+Electronics,2023-05,1045,Actual
+Electronics,2023-06,875,Actual
+Electronics,2023-07,875,Actual
+Electronics,2023-08,859,Actual
+Electronics,2023-09,793,Actual
+Electronics,2023-10,965,Actual
+Electronics,2023-11,1192,Actual
+Electronics,2023-12,851,Actual
+Electronics,2024-01,591,Actual
+Electronics,2024-02,469,Actual
+Electronics,2024-03,636,Actual
+Electronics,2024-04,700,Actual
+Electronics,2024-05,1059,Actual
+Electronics,2024-06,637,Actual
+Electronics,2024-07,710,Actual
+Electronics,2024-08,1188,Actual
+Electronics,2024-09,731,Actual
+Electronics,2024-10,910,Actual
+Electronics,2024-11,1136,Actual
+Electronics,2024-12,1151,Actual
+Electronics,2025-01,754,Actual
+Electronics,2025-02,706,Actual
+Electronics,2025-03,631,Actual
+Electronics,2025-04,558,Actual
+Electronics,2025-05,785,Actual
+Electronics,2025-06,366,Actual
+Electronics,2025-07,745,Actual
+Electronics,2025-08,918,Actual
+Electronics,2025-09,954,Actual
+Electronics,2025-10,1260,Actual
+Electronics,2025-11,992,Actual
+Electronics,2025-12,1022,Actual
+Electronics,2026-01,676,Forecast
+Electronics,2026-02,626,Forecast
+Electronics,2026-03,595,Forecast
+Industrial Equipment,2023-01,442,Actual
+Industrial Equipment,2023-02,672,Actual
+Industrial Equipment,2023-03,810,Actual
+Industrial Equipment,2023-04,850,Actual
+Industrial Equipment,2023-05,1074,Actual
+Industrial Equipment,2023-06,1079,Actual
+Industrial Equipment,2023-07,929,Actual
+Industrial Equipment,2023-08,849,Actual
+Industrial Equipment,2023-09,1087,Actual
+Industrial Equipment,2023-10,1083,Actual
+Industrial Equipment,2023-11,1106,Actual
+Industrial Equipment,2023-12,1139,Actual
+Industrial Equipment,2024-01,693,Actual
+Industrial Equipment,2024-02,654,Actual
+Industrial Equipment,2024-03,1288,Actual
+Industrial Equipment,2024-04,982,Actual
+Industrial Equipment,2024-05,1239,Actual
+Industrial Equipment,2024-06,823,Actual
+Industrial Equipment,2024-07,1097,Actual
+Industrial Equipment,2024-08,1029,Actual
+Industrial Equipment,2024-09,972,Actual
+Industrial Equipment,2024-10,977,Actual
+Industrial Equipment,2024-11,1050,Actual
+Industrial Equipment,2024-12,919,Actual
+Industrial Equipment,2025-01,731,Actual
+Industrial Equipment,2025-02,535,Actual
+Industrial Equipment,2025-03,782,Actual
+Industrial Equipment,2025-04,1127,Actual
+Industrial Equipment,2025-05,694,Actual
+Industrial Equipment,2025-06,527,Actual
+Industrial Equipment,2025-07,741,Actual
+Industrial Equipment,2025-08,703,Actual
+Industrial Equipment,2025-09,783,Actual
+Industrial Equipment,2025-10,996,Actual
+Industrial Equipment,2025-11,842,Actual
+Industrial Equipment,2025-12,1120,Actual
+Industrial Equipment,2026-01,986,Forecast
+Industrial Equipment,2026-02,983,Forecast
+Industrial Equipment,2026-03,1030,Forecast
+Packaging Materials,2023-01,815,Actual
+Packaging Materials,2023-02,794,Actual
+Packaging Materials,2023-03,847,Actual
+Packaging Materials,2023-04,862,Actual
+Packaging Materials,2023-05,1054,Actual
+Packaging Materials,2023-06,800,Actual
+Packaging Materials,2023-07,820,Actual
+Packaging Materials,2023-08,882,Actual
+Packaging Materials,2023-09,777,Actual
+Packaging Materials,2023-10,1248,Actual
+Packaging Materials,2023-11,1260,Actual
+Packaging Materials,2023-12,1191,Actual
+Packaging Materials,2024-01,530,Actual
+Packaging Materials,2024-02,780,Actual
+Packaging Materials,2024-03,1013,Actual
+Packaging Materials,2024-04,887,Actual
+Packaging Materials,2024-05,1219,Actual
+Packaging Materials,2024-06,970,Actual
+Packaging Materials,2024-07,953,Actual
+Packaging Materials,2024-08,1220,Actual
+Packaging Materials,2024-09,745,Actual
+Packaging Materials,2024-10,1133,Actual
+Packaging Materials,2024-11,1259,Actual
+Packaging Materials,2024-12,968,Actual
+Packaging Materials,2025-01,769,Actual
+Packaging Materials,2025-02,879,Actual
+Packaging Materials,2025-03,918,Actual
+Packaging Materials,2025-04,1058,Actual
+Packaging Materials,2025-05,951,Actual
+Packaging Materials,2025-06,768,Actual
+Packaging Materials,2025-07,930,Actual
+Packaging Materials,2025-08,682,Actual
+Packaging Materials,2025-09,970,Actual
+Packaging Materials,2025-10,1051,Actual
+Packaging Materials,2025-11,1249,Actual
+Packaging Materials,2025-12,1060,Actual
+Packaging Materials,2026-01,1060,Forecast
+Packaging Materials,2026-02,1060,Forecast
+Packaging Materials,2026-03,1060,Forecast
+Raw Materials,2023-01,127,Actual
+Raw Materials,2023-02,183,Actual
+Raw Materials,2023-03,184,Actual
+Raw Materials,2023-04,445,Actual
+Raw Materials,2023-05,177,Actual
+Raw Materials,2023-06,123,Actual
+Raw Materials,2023-07,184,Actual
+Raw Materials,2023-08,178,Actual
+Raw Materials,2023-09,277,Actual
+Raw Materials,2023-10,246,Actual
+Raw Materials,2023-11,279,Actual
+Raw Materials,2023-12,158,Actual
+Raw Materials,2024-01,192,Actual
+Raw Materials,2024-02,142,Actual
+Raw Materials,2024-03,170,Actual
+Raw Materials,2024-04,114,Actual
+Raw Materials,2024-05,187,Actual
+Raw Materials,2024-06,173,Actual
+Raw Materials,2024-07,269,Actual
+Raw Materials,2024-08,184,Actual
+Raw Materials,2024-09,171,Actual
+Raw Materials,2024-10,231,Actual
+Raw Materials,2024-11,202,Actual
+Raw Materials,2024-12,378,Actual
+Raw Materials,2025-01,145,Actual
+Raw Materials,2025-02,41,Actual
+Raw Materials,2025-03,94,Actual
+Raw Materials,2025-04,127,Actual
+Raw Materials,2025-05,243,Actual
+Raw Materials,2025-06,80,Actual
+Raw Materials,2025-07,105,Actual
+Raw Materials,2025-08,130,Actual
+Raw Materials,2025-09,167,Actual
+Raw Materials,2025-10,256,Actual
+Raw Materials,2025-11,237,Actual
+Raw Materials,2025-12,71,Actual
+Raw Materials,2026-01,145,Forecast
+Raw Materials,2026-02,41,Forecast
+Raw Materials,2026-03,94,Forecast

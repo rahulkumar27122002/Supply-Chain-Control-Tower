@@ -1,0 +1,53 @@
+relationship 203fa4f4-3df2-44d4-b114-4cf83b36d165
+	fromColumn: fact_orders.OrderDateKey
+	toColumn: dim_date.Date
+
+relationship 3a7f64ad-7826-4a39-bdba-bd94e499ed93
+	isActive: false
+	fromColumn: fact_orders.DeliveryDateKey
+	toColumn: dim_date.Date
+
+relationship 8d943d30-5cea-48f3-9b06-ed4100e2ae21
+	fromColumn: fact_orders.'Product ID'
+	toColumn: dim_product.'Product ID'
+
+relationship 7a3d7b2e-9ade-4565-86b0-22f5516bd470
+	fromColumn: fact_orders.Supplier
+	toColumn: dim_supplier.Supplier
+
+relationship fa14c78e-2ccc-4477-956b-6f9927f2034c
+	fromColumn: fact_orders.Warehouse
+	toColumn: dim_warehouse.Warehouse
+
+relationship 30a83e1b-f868-4dd0-8683-0db6593cec4d
+	fromColumn: dim_product.'Product Category'
+	toColumn: DimCategory.'Product Category'
+
+relationship 0cd870db-75c2-4031-b9fc-eff120673192
+	fromColumn: forecast_demand.'Product Category'
+	toColumn: DimCategory.'Product Category'
+
+relationship 862940d9-97cd-4bde-af18-f53d0d34108c
+	fromColumn: forecast_metrics.'Product Category'
+	toColumn: DimCategory.'Product Category'
+
+relationship 6111d14e-c802-43a1-b8fe-d5bf59b3379a
+	fromColumn: forecast_backtest.'Product Category'
+	toColumn: DimCategory.'Product Category'
+
+relationship d0b3cd34-992d-4d13-b68a-77e389275d4b
+	fromColumn: forecast_demand.MonthStart
+	toColumn: DimMonth.MonthStart
+
+relationship 5f7a04e4-d9a6-4881-90ce-4ca89abde3bc
+	fromColumn: forecast_backtest.MonthStart
+	toColumn: DimMonth.MonthStart
+
+relationship aa339c9c-ec78-4d8a-8b91-f5df3ecd6313
+	fromColumn: stockout_backtest.'Product ID'
+	toColumn: dim_product.'Product ID'
+
+relationship 0b856743-0044-468e-ac58-1ec602659287
+	fromColumn: stockout_backtest.PredictionMonthStart
+	toColumn: DimMonth.MonthStart
+

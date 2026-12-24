@@ -1,0 +1,17 @@
+table DimCategory
+	lineageTag: 93af5ff2-9356-48d5-bc56-40038534e4fa
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: a1356f44-581d-43d4-94d4-f2c00cf73c62
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	partition DimCategory = m
+		mode: import
+		source = ControlTower[DimCategory]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

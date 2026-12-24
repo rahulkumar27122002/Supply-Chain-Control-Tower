@@ -1,0 +1,66 @@
+table dim_date
+	lineageTag: 5cc397fa-a532-41d4-a0e1-547375a256b0
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: 9f128677-49af-4dc1-a065-b3b217976ac6
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: b35c51c7-ff34-474b-8932-3205f1062034
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d112525-ce57-4bf5-8b1d-5c69079d77ed
+		summarizeBy: none
+		sourceColumn: Month
+
+	column MonthName
+		dataType: string
+		lineageTag: 4c7903e9-757d-4969-a81f-7332906d7516
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: Month
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 2866b99f-1a49-4e9d-aa9d-1728900560af
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column YearMonth
+		dataType: string
+		lineageTag: 40726259-1676-40dc-a809-74db1055d11e
+		summarizeBy: none
+		sourceColumn: YearMonth
+		sortByColumn: MonthStart
+
+	column MonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 5822d605-6b32-43c9-ac76-3d0fd6888156
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_date = m
+		mode: import
+		source = ControlTower[dim_date]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

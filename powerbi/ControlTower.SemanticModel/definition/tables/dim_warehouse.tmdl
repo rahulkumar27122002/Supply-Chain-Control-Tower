@@ -1,0 +1,17 @@
+table dim_warehouse
+	lineageTag: 92c3178b-af16-4cba-bbcf-2d1c383a04f8
+
+	column Warehouse
+		dataType: string
+		lineageTag: 5a8ccb57-eec5-4ddb-ab3f-24665510c6b5
+		summarizeBy: none
+		sourceColumn: Warehouse
+
+	partition dim_warehouse = m
+		mode: import
+		source = ControlTower[dim_warehouse]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

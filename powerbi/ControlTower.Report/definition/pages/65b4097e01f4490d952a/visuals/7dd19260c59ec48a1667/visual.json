@@ -1,0 +1,348 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "7dd19260c59ec48a1667",
+  "position": {
+    "x": 18,
+    "y": 990,
+    "width": 1244,
+    "height": 150,
+    "z": 12000,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "objects": {
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#15558A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCE5ED'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'All suppliers | full-period clusters describe patterns and do not rank suppliers'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#142D42'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Performance_Tier"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Performance_Tier",
+              "nativeQueryRef": "Performance_Tier",
+              "displayName": "Cluster profile"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Supplier_Count"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Supplier_Count",
+              "nativeQueryRef": "Supplier_Count",
+              "displayName": "Suppliers"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "On_Time_Rate"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.On_Time_Rate",
+              "nativeQueryRef": "On_Time_Rate",
+              "displayName": "On time"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Avg_Lead_Time"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Avg_Lead_Time",
+              "nativeQueryRef": "Avg_Lead_Time",
+              "displayName": "Avg days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Mean_Supplier_Lead_Time_SD"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Mean_Supplier_Lead_Time_SD",
+              "nativeQueryRef": "Mean_Supplier_Lead_Time_SD",
+              "displayName": "Mean supplier SD (days)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Total_Purchase_Cost"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Total_Purchase_Cost",
+              "nativeQueryRef": "Total_Purchase_Cost",
+              "displayName": "Spend"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "supplier_cluster_profiles"
+                    }
+                  },
+                  "Property": "Spend_Pct"
+                }
+              },
+              "queryRef": "supplier_cluster_profiles.Spend_Pct",
+              "nativeQueryRef": "Spend_Pct",
+              "displayName": "Spend share"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "supplier_cluster_profiles"
+                  }
+                },
+                "Property": "Avg_Lead_Time"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    }
+  }
+}

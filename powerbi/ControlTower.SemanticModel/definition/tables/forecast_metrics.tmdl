@@ -1,0 +1,56 @@
+table forecast_metrics
+	lineageTag: 26accd56-b9da-43c1-9ed1-f22a897a7ba5
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: 5fb4fe96-2623-42b1-895e-f61f38a3701b
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column Model
+		dataType: string
+		lineageTag: 843bb12d-76cd-4a83-8067-a17300048e59
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Evaluation_Split
+		dataType: string
+		lineageTag: 52ff5bcd-cef8-4c46-9541-8591818aa046
+		summarizeBy: none
+		sourceColumn: Evaluation_Split
+
+	column MAE
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 85a9d9ba-abf4-4af1-b06f-6f461505f2df
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column RMSE
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 68e29494-6bf9-4a2d-9ff3-e080d2a65414
+		summarizeBy: none
+		sourceColumn: RMSE
+
+	column WAPE
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 5457e909-b772-452e-a5cf-dcfb28e9522d
+		summarizeBy: none
+		sourceColumn: WAPE
+
+	column Selected_Model
+		dataType: boolean
+		lineageTag: a51f37f3-9d8e-41bc-9015-0fc69994a211
+		summarizeBy: none
+		sourceColumn: Selected_Model
+
+	partition forecast_metrics = m
+		mode: import
+		source = ControlTower[forecast_metrics]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,30 @@
+table dim_supplier
+	lineageTag: 75c97f66-4b10-4ca3-a3df-820d59a8f396
+
+	column Supplier
+		dataType: string
+		lineageTag: 4cf9f3dd-ba31-4acb-bfb6-74f9ea9c86d3
+		summarizeBy: none
+		sourceColumn: Supplier
+
+	column Cluster
+		dataType: int64
+		formatString: 0
+		lineageTag: f5f82e8e-f32b-4d23-bdaa-be29adbc32bc
+		summarizeBy: none
+		sourceColumn: Cluster
+
+	column Performance_Tier
+		dataType: string
+		lineageTag: b85a5163-4c3d-4dc2-b484-fed8344555eb
+		summarizeBy: none
+		sourceColumn: Performance_Tier
+
+	partition dim_supplier = m
+		mode: import
+		source = ControlTower[dim_supplier]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

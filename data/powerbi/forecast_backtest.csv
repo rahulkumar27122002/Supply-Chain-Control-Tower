@@ -1,0 +1,235 @@
+Product Category,Forecast_Origin,YearMonth,Horizon,Model,Actual_Units,Predicted_Units,Absolute_Error,Evaluation_Split
+Automotive Parts,2024-12,2025-01,1,Naive,841,1336,495,Validation 1
+Automotive Parts,2024-12,2025-02,2,Naive,646,1336,690,Validation 1
+Automotive Parts,2024-12,2025-03,3,Naive,960,1336,376,Validation 1
+Automotive Parts,2025-03,2025-04,1,Naive,1006,960,46,Validation 2
+Automotive Parts,2025-03,2025-05,2,Naive,1056,960,96,Validation 2
+Automotive Parts,2025-03,2025-06,3,Naive,1031,960,71,Validation 2
+Automotive Parts,2025-06,2025-07,1,Naive,842,1031,189,Validation 3
+Automotive Parts,2025-06,2025-08,2,Naive,1036,1031,5,Validation 3
+Automotive Parts,2025-06,2025-09,3,Naive,950,1031,81,Validation 3
+Automotive Parts,2024-12,2025-01,1,Seasonal naive,841,1035,194,Validation 1
+Automotive Parts,2024-12,2025-02,2,Seasonal naive,646,693,47,Validation 1
+Automotive Parts,2024-12,2025-03,3,Seasonal naive,960,1059,99,Validation 1
+Automotive Parts,2025-03,2025-04,1,Seasonal naive,1006,1078,72,Validation 2
+Automotive Parts,2025-03,2025-05,2,Seasonal naive,1056,1133,77,Validation 2
+Automotive Parts,2025-03,2025-06,3,Seasonal naive,1031,910,121,Validation 2
+Automotive Parts,2025-06,2025-07,1,Seasonal naive,842,1143,301,Validation 3
+Automotive Parts,2025-06,2025-08,2,Seasonal naive,1036,1333,297,Validation 3
+Automotive Parts,2025-06,2025-09,3,Seasonal naive,950,1463,513,Validation 3
+Automotive Parts,2024-12,2025-01,1,Three-month moving average,841,1196,355,Validation 1
+Automotive Parts,2024-12,2025-02,2,Three-month moving average,646,1262,616,Validation 1
+Automotive Parts,2024-12,2025-03,3,Three-month moving average,960,1265,305,Validation 1
+Automotive Parts,2025-03,2025-04,1,Three-month moving average,1006,816,190,Validation 2
+Automotive Parts,2025-03,2025-05,2,Three-month moving average,1056,807,249,Validation 2
+Automotive Parts,2025-03,2025-06,3,Three-month moving average,1031,861,170,Validation 2
+Automotive Parts,2025-06,2025-07,1,Three-month moving average,842,1031,189,Validation 3
+Automotive Parts,2025-06,2025-08,2,Three-month moving average,1036,1039,3,Validation 3
+Automotive Parts,2025-06,2025-09,3,Three-month moving average,950,1034,84,Validation 3
+Automotive Parts,2024-12,2025-01,1,Gradient Boosting,841,944,103,Validation 1
+Automotive Parts,2024-12,2025-02,2,Gradient Boosting,646,961,315,Validation 1
+Automotive Parts,2024-12,2025-03,3,Gradient Boosting,960,955,5,Validation 1
+Automotive Parts,2025-03,2025-04,1,Gradient Boosting,1006,1126,120,Validation 2
+Automotive Parts,2025-03,2025-05,2,Gradient Boosting,1056,1077,21,Validation 2
+Automotive Parts,2025-03,2025-06,3,Gradient Boosting,1031,1034,3,Validation 2
+Automotive Parts,2025-06,2025-07,1,Gradient Boosting,842,1122,280,Validation 3
+Automotive Parts,2025-06,2025-08,2,Gradient Boosting,1036,1301,265,Validation 3
+Automotive Parts,2025-06,2025-09,3,Gradient Boosting,950,1328,378,Validation 3
+Automotive Parts,2025-09,2025-10,1,Gradient Boosting,1041,1152,111,Final Test
+Automotive Parts,2025-09,2025-11,2,Gradient Boosting,1216,1272,56,Final Test
+Automotive Parts,2025-09,2025-12,3,Gradient Boosting,1199,1190,9,Final Test
+Consumer Goods,2024-12,2025-01,1,Naive,469,962,493,Validation 1
+Consumer Goods,2024-12,2025-02,2,Naive,404,962,558,Validation 1
+Consumer Goods,2024-12,2025-03,3,Naive,748,962,214,Validation 1
+Consumer Goods,2025-03,2025-04,1,Naive,664,748,84,Validation 2
+Consumer Goods,2025-03,2025-05,2,Naive,726,748,22,Validation 2
+Consumer Goods,2025-03,2025-06,3,Naive,430,748,318,Validation 2
+Consumer Goods,2025-06,2025-07,1,Naive,781,430,351,Validation 3
+Consumer Goods,2025-06,2025-08,2,Naive,630,430,200,Validation 3
+Consumer Goods,2025-06,2025-09,3,Naive,681,430,251,Validation 3
+Consumer Goods,2024-12,2025-01,1,Seasonal naive,469,639,170,Validation 1
+Consumer Goods,2024-12,2025-02,2,Seasonal naive,404,351,53,Validation 1
+Consumer Goods,2024-12,2025-03,3,Seasonal naive,748,798,50,Validation 1
+Consumer Goods,2025-03,2025-04,1,Seasonal naive,664,788,124,Validation 2
+Consumer Goods,2025-03,2025-05,2,Seasonal naive,726,614,112,Validation 2
+Consumer Goods,2025-03,2025-06,3,Seasonal naive,430,747,317,Validation 2
+Consumer Goods,2025-06,2025-07,1,Seasonal naive,781,740,41,Validation 3
+Consumer Goods,2025-06,2025-08,2,Seasonal naive,630,744,114,Validation 3
+Consumer Goods,2025-06,2025-09,3,Seasonal naive,681,843,162,Validation 3
+Consumer Goods,2024-12,2025-01,1,Three-month moving average,469,956,487,Validation 1
+Consumer Goods,2024-12,2025-02,2,Three-month moving average,404,894,490,Validation 1
+Consumer Goods,2024-12,2025-03,3,Three-month moving average,748,937,189,Validation 1
+Consumer Goods,2025-03,2025-04,1,Three-month moving average,664,540,124,Validation 2
+Consumer Goods,2025-03,2025-05,2,Three-month moving average,726,564,162,Validation 2
+Consumer Goods,2025-03,2025-06,3,Three-month moving average,430,617,187,Validation 2
+Consumer Goods,2025-06,2025-07,1,Three-month moving average,781,607,174,Validation 3
+Consumer Goods,2025-06,2025-08,2,Three-month moving average,630,588,42,Validation 3
+Consumer Goods,2025-06,2025-09,3,Three-month moving average,681,541,140,Validation 3
+Consumer Goods,2024-12,2025-01,1,Gradient Boosting,469,756,287,Validation 1
+Consumer Goods,2024-12,2025-02,2,Gradient Boosting,404,643,239,Validation 1
+Consumer Goods,2024-12,2025-03,3,Gradient Boosting,748,770,22,Validation 1
+Consumer Goods,2025-03,2025-04,1,Gradient Boosting,664,777,113,Validation 2
+Consumer Goods,2025-03,2025-05,2,Gradient Boosting,726,720,6,Validation 2
+Consumer Goods,2025-03,2025-06,3,Gradient Boosting,430,760,330,Validation 2
+Consumer Goods,2025-06,2025-07,1,Gradient Boosting,781,719,62,Validation 3
+Consumer Goods,2025-06,2025-08,2,Gradient Boosting,630,717,87,Validation 3
+Consumer Goods,2025-06,2025-09,3,Gradient Boosting,681,837,156,Validation 3
+Consumer Goods,2025-09,2025-10,1,Seasonal naive,818,1143,325,Final Test
+Consumer Goods,2025-09,2025-11,2,Seasonal naive,777,763,14,Final Test
+Consumer Goods,2025-09,2025-12,3,Seasonal naive,880,962,82,Final Test
+Electronics,2024-12,2025-01,1,Naive,754,1151,397,Validation 1
+Electronics,2024-12,2025-02,2,Naive,706,1151,445,Validation 1
+Electronics,2024-12,2025-03,3,Naive,631,1151,520,Validation 1
+Electronics,2025-03,2025-04,1,Naive,558,631,73,Validation 2
+Electronics,2025-03,2025-05,2,Naive,785,631,154,Validation 2
+Electronics,2025-03,2025-06,3,Naive,366,631,265,Validation 2
+Electronics,2025-06,2025-07,1,Naive,745,366,379,Validation 3
+Electronics,2025-06,2025-08,2,Naive,918,366,552,Validation 3
+Electronics,2025-06,2025-09,3,Naive,954,366,588,Validation 3
+Electronics,2024-12,2025-01,1,Seasonal naive,754,591,163,Validation 1
+Electronics,2024-12,2025-02,2,Seasonal naive,706,469,237,Validation 1
+Electronics,2024-12,2025-03,3,Seasonal naive,631,636,5,Validation 1
+Electronics,2025-03,2025-04,1,Seasonal naive,558,700,142,Validation 2
+Electronics,2025-03,2025-05,2,Seasonal naive,785,1059,274,Validation 2
+Electronics,2025-03,2025-06,3,Seasonal naive,366,637,271,Validation 2
+Electronics,2025-06,2025-07,1,Seasonal naive,745,710,35,Validation 3
+Electronics,2025-06,2025-08,2,Seasonal naive,918,1188,270,Validation 3
+Electronics,2025-06,2025-09,3,Seasonal naive,954,731,223,Validation 3
+Electronics,2024-12,2025-01,1,Three-month moving average,754,1066,312,Validation 1
+Electronics,2024-12,2025-02,2,Three-month moving average,706,1118,412,Validation 1
+Electronics,2024-12,2025-03,3,Three-month moving average,631,1111,480,Validation 1
+Electronics,2025-03,2025-04,1,Three-month moving average,558,697,139,Validation 2
+Electronics,2025-03,2025-05,2,Three-month moving average,785,678,107,Validation 2
+Electronics,2025-03,2025-06,3,Three-month moving average,366,669,303,Validation 2
+Electronics,2025-06,2025-07,1,Three-month moving average,745,570,175,Validation 3
+Electronics,2025-06,2025-08,2,Three-month moving average,918,574,344,Validation 3
+Electronics,2025-06,2025-09,3,Three-month moving average,954,503,451,Validation 3
+Electronics,2024-12,2025-01,1,Gradient Boosting,754,603,151,Validation 1
+Electronics,2024-12,2025-02,2,Gradient Boosting,706,614,92,Validation 1
+Electronics,2024-12,2025-03,3,Gradient Boosting,631,647,16,Validation 1
+Electronics,2025-03,2025-04,1,Gradient Boosting,558,647,89,Validation 2
+Electronics,2025-03,2025-05,2,Gradient Boosting,785,910,125,Validation 2
+Electronics,2025-03,2025-06,3,Gradient Boosting,366,748,382,Validation 2
+Electronics,2025-06,2025-07,1,Gradient Boosting,745,685,60,Validation 3
+Electronics,2025-06,2025-08,2,Gradient Boosting,918,1098,180,Validation 3
+Electronics,2025-06,2025-09,3,Gradient Boosting,954,748,206,Validation 3
+Electronics,2025-09,2025-10,1,Gradient Boosting,1260,1039,221,Final Test
+Electronics,2025-09,2025-11,2,Gradient Boosting,992,1059,67,Final Test
+Electronics,2025-09,2025-12,3,Gradient Boosting,1022,1059,37,Final Test
+Industrial Equipment,2024-12,2025-01,1,Naive,731,919,188,Validation 1
+Industrial Equipment,2024-12,2025-02,2,Naive,535,919,384,Validation 1
+Industrial Equipment,2024-12,2025-03,3,Naive,782,919,137,Validation 1
+Industrial Equipment,2025-03,2025-04,1,Naive,1127,782,345,Validation 2
+Industrial Equipment,2025-03,2025-05,2,Naive,694,782,88,Validation 2
+Industrial Equipment,2025-03,2025-06,3,Naive,527,782,255,Validation 2
+Industrial Equipment,2025-06,2025-07,1,Naive,741,527,214,Validation 3
+Industrial Equipment,2025-06,2025-08,2,Naive,703,527,176,Validation 3
+Industrial Equipment,2025-06,2025-09,3,Naive,783,527,256,Validation 3
+Industrial Equipment,2024-12,2025-01,1,Seasonal naive,731,693,38,Validation 1
+Industrial Equipment,2024-12,2025-02,2,Seasonal naive,535,654,119,Validation 1
+Industrial Equipment,2024-12,2025-03,3,Seasonal naive,782,1288,506,Validation 1
+Industrial Equipment,2025-03,2025-04,1,Seasonal naive,1127,982,145,Validation 2
+Industrial Equipment,2025-03,2025-05,2,Seasonal naive,694,1239,545,Validation 2
+Industrial Equipment,2025-03,2025-06,3,Seasonal naive,527,823,296,Validation 2
+Industrial Equipment,2025-06,2025-07,1,Seasonal naive,741,1097,356,Validation 3
+Industrial Equipment,2025-06,2025-08,2,Seasonal naive,703,1029,326,Validation 3
+Industrial Equipment,2025-06,2025-09,3,Seasonal naive,783,972,189,Validation 3
+Industrial Equipment,2024-12,2025-01,1,Three-month moving average,731,982,251,Validation 1
+Industrial Equipment,2024-12,2025-02,2,Three-month moving average,535,984,449,Validation 1
+Industrial Equipment,2024-12,2025-03,3,Three-month moving average,782,962,180,Validation 1
+Industrial Equipment,2025-03,2025-04,1,Three-month moving average,1127,683,444,Validation 2
+Industrial Equipment,2025-03,2025-05,2,Three-month moving average,694,667,27,Validation 2
+Industrial Equipment,2025-03,2025-06,3,Three-month moving average,527,710,183,Validation 2
+Industrial Equipment,2025-06,2025-07,1,Three-month moving average,741,783,42,Validation 3
+Industrial Equipment,2025-06,2025-08,2,Three-month moving average,703,668,35,Validation 3
+Industrial Equipment,2025-06,2025-09,3,Three-month moving average,783,659,124,Validation 3
+Industrial Equipment,2024-12,2025-01,1,Gradient Boosting,731,870,139,Validation 1
+Industrial Equipment,2024-12,2025-02,2,Gradient Boosting,535,1046,511,Validation 1
+Industrial Equipment,2024-12,2025-03,3,Gradient Boosting,782,1034,252,Validation 1
+Industrial Equipment,2025-03,2025-04,1,Gradient Boosting,1127,1051,76,Validation 2
+Industrial Equipment,2025-03,2025-05,2,Gradient Boosting,694,893,199,Validation 2
+Industrial Equipment,2025-03,2025-06,3,Gradient Boosting,527,1051,524,Validation 2
+Industrial Equipment,2025-06,2025-07,1,Gradient Boosting,741,1035,294,Validation 3
+Industrial Equipment,2025-06,2025-08,2,Gradient Boosting,703,1064,361,Validation 3
+Industrial Equipment,2025-06,2025-09,3,Gradient Boosting,783,896,113,Validation 3
+Industrial Equipment,2025-09,2025-10,1,Three-month moving average,996,742,254,Final Test
+Industrial Equipment,2025-09,2025-11,2,Three-month moving average,842,743,99,Final Test
+Industrial Equipment,2025-09,2025-12,3,Three-month moving average,1120,756,364,Final Test
+Packaging Materials,2024-12,2025-01,1,Naive,769,968,199,Validation 1
+Packaging Materials,2024-12,2025-02,2,Naive,879,968,89,Validation 1
+Packaging Materials,2024-12,2025-03,3,Naive,918,968,50,Validation 1
+Packaging Materials,2025-03,2025-04,1,Naive,1058,918,140,Validation 2
+Packaging Materials,2025-03,2025-05,2,Naive,951,918,33,Validation 2
+Packaging Materials,2025-03,2025-06,3,Naive,768,918,150,Validation 2
+Packaging Materials,2025-06,2025-07,1,Naive,930,768,162,Validation 3
+Packaging Materials,2025-06,2025-08,2,Naive,682,768,86,Validation 3
+Packaging Materials,2025-06,2025-09,3,Naive,970,768,202,Validation 3
+Packaging Materials,2024-12,2025-01,1,Seasonal naive,769,530,239,Validation 1
+Packaging Materials,2024-12,2025-02,2,Seasonal naive,879,780,99,Validation 1
+Packaging Materials,2024-12,2025-03,3,Seasonal naive,918,1013,95,Validation 1
+Packaging Materials,2025-03,2025-04,1,Seasonal naive,1058,887,171,Validation 2
+Packaging Materials,2025-03,2025-05,2,Seasonal naive,951,1219,268,Validation 2
+Packaging Materials,2025-03,2025-06,3,Seasonal naive,768,970,202,Validation 2
+Packaging Materials,2025-06,2025-07,1,Seasonal naive,930,953,23,Validation 3
+Packaging Materials,2025-06,2025-08,2,Seasonal naive,682,1220,538,Validation 3
+Packaging Materials,2025-06,2025-09,3,Seasonal naive,970,745,225,Validation 3
+Packaging Materials,2024-12,2025-01,1,Three-month moving average,769,1120,351,Validation 1
+Packaging Materials,2024-12,2025-02,2,Three-month moving average,879,1116,237,Validation 1
+Packaging Materials,2024-12,2025-03,3,Three-month moving average,918,1068,150,Validation 1
+Packaging Materials,2025-03,2025-04,1,Three-month moving average,1058,855,203,Validation 2
+Packaging Materials,2025-03,2025-05,2,Three-month moving average,951,884,67,Validation 2
+Packaging Materials,2025-03,2025-06,3,Three-month moving average,768,886,118,Validation 2
+Packaging Materials,2025-06,2025-07,1,Three-month moving average,930,926,4,Validation 3
+Packaging Materials,2025-06,2025-08,2,Three-month moving average,682,882,200,Validation 3
+Packaging Materials,2025-06,2025-09,3,Three-month moving average,970,858,112,Validation 3
+Packaging Materials,2024-12,2025-01,1,Gradient Boosting,769,796,27,Validation 1
+Packaging Materials,2024-12,2025-02,2,Gradient Boosting,879,823,56,Validation 1
+Packaging Materials,2024-12,2025-03,3,Gradient Boosting,918,1079,161,Validation 1
+Packaging Materials,2025-03,2025-04,1,Gradient Boosting,1058,987,71,Validation 2
+Packaging Materials,2025-03,2025-05,2,Gradient Boosting,951,1121,170,Validation 2
+Packaging Materials,2025-03,2025-06,3,Gradient Boosting,768,1095,327,Validation 2
+Packaging Materials,2025-06,2025-07,1,Gradient Boosting,930,975,45,Validation 3
+Packaging Materials,2025-06,2025-08,2,Gradient Boosting,682,1071,389,Validation 3
+Packaging Materials,2025-06,2025-09,3,Gradient Boosting,970,977,7,Validation 3
+Packaging Materials,2025-09,2025-10,1,Naive,1051,970,81,Final Test
+Packaging Materials,2025-09,2025-11,2,Naive,1249,970,279,Final Test
+Packaging Materials,2025-09,2025-12,3,Naive,1060,970,90,Final Test
+Raw Materials,2024-12,2025-01,1,Naive,145,378,233,Validation 1
+Raw Materials,2024-12,2025-02,2,Naive,41,378,337,Validation 1
+Raw Materials,2024-12,2025-03,3,Naive,94,378,284,Validation 1
+Raw Materials,2025-03,2025-04,1,Naive,127,94,33,Validation 2
+Raw Materials,2025-03,2025-05,2,Naive,243,94,149,Validation 2
+Raw Materials,2025-03,2025-06,3,Naive,80,94,14,Validation 2
+Raw Materials,2025-06,2025-07,1,Naive,105,80,25,Validation 3
+Raw Materials,2025-06,2025-08,2,Naive,130,80,50,Validation 3
+Raw Materials,2025-06,2025-09,3,Naive,167,80,87,Validation 3
+Raw Materials,2024-12,2025-01,1,Seasonal naive,145,192,47,Validation 1
+Raw Materials,2024-12,2025-02,2,Seasonal naive,41,142,101,Validation 1
+Raw Materials,2024-12,2025-03,3,Seasonal naive,94,170,76,Validation 1
+Raw Materials,2025-03,2025-04,1,Seasonal naive,127,114,13,Validation 2
+Raw Materials,2025-03,2025-05,2,Seasonal naive,243,187,56,Validation 2
+Raw Materials,2025-03,2025-06,3,Seasonal naive,80,173,93,Validation 2
+Raw Materials,2025-06,2025-07,1,Seasonal naive,105,269,164,Validation 3
+Raw Materials,2025-06,2025-08,2,Seasonal naive,130,184,54,Validation 3
+Raw Materials,2025-06,2025-09,3,Seasonal naive,167,171,4,Validation 3
+Raw Materials,2024-12,2025-01,1,Three-month moving average,145,270,125,Validation 1
+Raw Materials,2024-12,2025-02,2,Three-month moving average,41,283,242,Validation 1
+Raw Materials,2024-12,2025-03,3,Three-month moving average,94,311,217,Validation 1
+Raw Materials,2025-03,2025-04,1,Three-month moving average,127,93,34,Validation 2
+Raw Materials,2025-03,2025-05,2,Three-month moving average,243,76,167,Validation 2
+Raw Materials,2025-03,2025-06,3,Three-month moving average,80,88,8,Validation 2
+Raw Materials,2025-06,2025-07,1,Three-month moving average,105,150,45,Validation 3
+Raw Materials,2025-06,2025-08,2,Three-month moving average,130,158,28,Validation 3
+Raw Materials,2025-06,2025-09,3,Three-month moving average,167,129,38,Validation 3
+Raw Materials,2024-12,2025-01,1,Gradient Boosting,145,189,44,Validation 1
+Raw Materials,2024-12,2025-02,2,Gradient Boosting,41,206,165,Validation 1
+Raw Materials,2024-12,2025-03,3,Gradient Boosting,94,193,99,Validation 1
+Raw Materials,2025-03,2025-04,1,Gradient Boosting,127,175,48,Validation 2
+Raw Materials,2025-03,2025-05,2,Gradient Boosting,243,199,44,Validation 2
+Raw Materials,2025-03,2025-06,3,Gradient Boosting,80,199,119,Validation 2
+Raw Materials,2025-06,2025-07,1,Gradient Boosting,105,220,115,Validation 3
+Raw Materials,2025-06,2025-08,2,Gradient Boosting,130,194,64,Validation 3
+Raw Materials,2025-06,2025-09,3,Gradient Boosting,167,216,49,Validation 3
+Raw Materials,2025-09,2025-10,1,Seasonal naive,256,231,25,Final Test
+Raw Materials,2025-09,2025-11,2,Seasonal naive,237,202,35,Final Test
+Raw Materials,2025-09,2025-12,3,Seasonal naive,71,378,307,Final Test

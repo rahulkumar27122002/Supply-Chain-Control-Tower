@@ -1,0 +1,127 @@
+table stockout_model_metrics
+	lineageTag: 3bdfd30a-08dd-498e-95e0-3bb1f853703d
+
+	column Model
+		dataType: string
+		lineageTag: 634f4289-3a91-4c69-91ee-883743a798ca
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Evaluation_Split
+		dataType: string
+		lineageTag: 8c894317-fac5-4abb-b85c-83578d777e61
+		summarizeBy: none
+		sourceColumn: Evaluation_Split
+
+	column Observations
+		dataType: int64
+		formatString: #,0
+		lineageTag: f407309f-a9e7-4320-97c4-ce889b56cb21
+		summarizeBy: none
+		sourceColumn: Observations
+
+	column Positives
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5606a2ef-ba5c-49f0-a45e-e2b7acdebd21
+		summarizeBy: none
+		sourceColumn: Positives
+
+	column Prevalence
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 1897aff3-e0d5-4a8b-a440-8a7e5f450fb8
+		summarizeBy: none
+		sourceColumn: Prevalence
+
+	column Threshold
+		dataType: double
+		formatString: 0.0000
+		lineageTag: c7669e90-2ae7-45c1-afe4-b9a164d1db34
+		summarizeBy: none
+		sourceColumn: Threshold
+
+	column High_Threshold
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 2f73979b-b8a8-4f16-8ff6-f06aa449ea1d
+		summarizeBy: none
+		sourceColumn: High_Threshold
+
+	column Precision
+		dataType: double
+		formatString: 0.00%
+		lineageTag: b1026852-cf6f-46f1-b1b5-b89f80e6d923
+		summarizeBy: none
+		sourceColumn: Precision
+
+	column Recall
+		dataType: double
+		formatString: 0.00%
+		lineageTag: bc890c48-aaf0-4dd5-86d4-4cfd9157ecc9
+		summarizeBy: none
+		sourceColumn: Recall
+
+	column F1
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 1ba4b51a-1b01-40a9-a0ae-4af3e2e7b3eb
+		summarizeBy: none
+		sourceColumn: F1
+
+	column Average_Precision
+		dataType: double
+		formatString: 0.00%
+		lineageTag: a10e3485-d6a0-4386-aafe-a848027aa192
+		summarizeBy: none
+		sourceColumn: Average_Precision
+
+	column Brier_Score
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 03b12871-e297-4e1c-bab8-5d9e969671dc
+		summarizeBy: none
+		sourceColumn: Brier_Score
+
+	column TN
+		dataType: int64
+		formatString: #,0
+		lineageTag: 28a771d3-8463-4a38-a082-f0150e6aa783
+		summarizeBy: none
+		sourceColumn: TN
+
+	column FP
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8f6a0e8a-50ca-442b-a43f-9c5ea3494374
+		summarizeBy: none
+		sourceColumn: FP
+
+	column FN
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2a12399e-98dc-4ee1-b454-3fd47ac36ce7
+		summarizeBy: none
+		sourceColumn: FN
+
+	column TP
+		dataType: int64
+		formatString: #,0
+		lineageTag: cf8cfc6c-a659-4dfa-beb1-b858823371c8
+		summarizeBy: none
+		sourceColumn: TP
+
+	column Selected_Model
+		dataType: boolean
+		lineageTag: 63307eb0-883d-45b6-a120-edb5d8acc85f
+		summarizeBy: none
+		sourceColumn: Selected_Model
+
+	partition stockout_model_metrics = m
+		mode: import
+		source = ControlTower[stockout_model_metrics]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

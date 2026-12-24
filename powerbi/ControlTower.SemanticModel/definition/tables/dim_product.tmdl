@@ -1,0 +1,73 @@
+table dim_product
+	lineageTag: 9f88f7d2-a6a5-47bd-9311-7b37b33b168e
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 6d5a961e-a885-45f0-b796-15005931585e
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: e97f85c2-3390-425c-bd54-2908a1227ee9
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column 'Reorder Level'
+		dataType: int64
+		formatString: #,0
+		lineageTag: bf8a0c94-c71c-41f6-b471-6615fff60b6e
+		summarizeBy: none
+		sourceColumn: Reorder Level
+
+	column Stockout_Risk_Score
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 38271d41-8bcb-4e54-9235-47a75acd6a58
+		summarizeBy: none
+		sourceColumn: Stockout_Risk_Score
+
+	column Risk_Tier
+		dataType: string
+		lineageTag: a049ee6a-b9d5-4f45-92db-82ae81054264
+		summarizeBy: none
+		sourceColumn: Risk_Tier
+
+	column PredictionMonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: fe608505-92a5-4a75-8e21-857a250c09ce
+		summarizeBy: none
+		sourceColumn: PredictionMonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PredictionOriginStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 6e9177fe-69ed-458e-a8f5-4836aaa987e5
+		summarizeBy: none
+		sourceColumn: PredictionOriginStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Selected_Model
+		dataType: string
+		lineageTag: df7968a0-8141-4b4f-8642-3591be60f91b
+		summarizeBy: none
+		sourceColumn: Selected_Model
+
+	column Risk_Definition
+		dataType: string
+		lineageTag: 7d24f529-8749-41c8-b9ac-ded2fc976ab0
+		summarizeBy: none
+		sourceColumn: Risk_Definition
+
+	partition dim_product = m
+		mode: import
+		source = ControlTower[dim_product]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

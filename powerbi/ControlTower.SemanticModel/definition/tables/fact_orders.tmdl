@@ -1,0 +1,408 @@
+table fact_orders
+	lineageTag: 3a3a37e9-4df5-4d22-af07-5baab40d062c
+
+	measure Revenue = SUM('fact_orders'[Sales Revenue])
+		formatString: #,0.00
+		displayFolder: Executive
+		lineageTag: 9ee5d1ed-c51a-4f9e-840c-9e0599c817f1
+
+	measure 'Purchase Spend' = SUM('fact_orders'[Purchase Cost])
+		formatString: #,0.00
+		displayFolder: Executive
+		lineageTag: 0ab72060-2d01-49af-b460-2658572f4408
+
+	measure 'Gross Profit' = [Revenue] - [Purchase Spend]
+		formatString: #,0.00
+		displayFolder: Executive
+		lineageTag: a872e8a1-af73-455e-b3fd-5423dca8ad21
+
+	measure 'Gross Margin %' = DIVIDE([Gross Profit], [Revenue])
+		formatString: 0.00%
+		displayFolder: Executive
+		lineageTag: dda9efe7-394f-467b-afa0-83059ffb6acd
+
+	measure Orders = DISTINCTCOUNT('fact_orders'[Order ID])
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: c6bd2a20-b92a-45d8-a1cd-30f295830bbb
+
+	measure 'Delivered Orders' = COALESCE(CALCULATE([Orders], KEEPFILTERS('fact_orders'[Order Status] = "Delivered")), 0)
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: 7ce64274-eded-4974-9c31-d9f72c64d1e5
+
+	measure 'Delayed Orders' = COALESCE(CALCULATE([Orders], KEEPFILTERS('fact_orders'[Order Status] = "Delayed")), 0)
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: b91018b8-8dac-4444-9dbb-ed97d7059ac7
+
+	measure 'Cancelled Orders' = COALESCE(CALCULATE([Orders], KEEPFILTERS('fact_orders'[Order Status] = "Cancelled")), 0)
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: bb3076db-45c7-4923-9da9-01bf349f09d5
+
+	measure 'Cancellation Rate %' = DIVIDE([Cancelled Orders], [Orders])
+		formatString: 0.00%
+		displayFolder: Executive
+		lineageTag: 20a83637-13f0-49f1-b550-23b781755a8b
+
+	measure 'Operational Orders' = CALCULATE([Orders], KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"))
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: 2c85e6e2-a2ca-4ad2-9a63-d4be806f12f4
+
+	measure 'Units Sold' = CALCULATE(SUM('fact_orders'[Sales Quantity]), KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"))
+		formatString: #,0
+		displayFolder: Executive
+		lineageTag: 5101987d-56ad-4cf6-87a1-17bd2e166aa9
+
+	measure 'Repeat Buyer Rate %' =
+			VAR Buyers = FILTER(VALUES('fact_orders'[Customer ID]), [Operational Orders] > 0)
+			VAR RepeatBuyers = FILTER(Buyers, [Operational Orders] > 1)
+			RETURN DIVIDE(COALESCE(COUNTROWS(RepeatBuyers), 0), COUNTROWS(Buyers))
+		formatString: 0.00%
+		displayFolder: Executive
+		lineageTag: 5b431307-a508-4b7b-b92d-8908f16969dc
+
+	measure 'On-Time Orders' = COALESCE(CALCULATE([Operational Orders], KEEPFILTERS('fact_orders'[Is On-Time] = TRUE())), 0)
+		formatString: #,0
+		displayFolder: Delivery
+		lineageTag: 1a8cd31b-6900-41eb-9de6-c1a5cc98cefc
+
+	measure 'On-Time Delivery %' = DIVIDE([On-Time Orders], [Operational Orders])
+		formatString: 0.00%
+		displayFolder: Delivery
+		lineageTag: 07a0e77a-4540-45c8-a4ae-e2255d99aa7a
+
+	measure 'Average Lead Days' = CALCULATE(AVERAGE('fact_orders'[Lead Time]), KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"))
+		formatString: #,0.00
+		displayFolder: Delivery
+		lineageTag: 5b4f1fe4-811f-41c8-a83c-25d2a1062849
+
+	measure 'Average Delay Days' = CALCULATE(AVERAGE('fact_orders'[Delivery Delay (Days)]), KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"))
+		formatString: #,0.00
+		displayFolder: Delivery
+		lineageTag: 68582a79-9b20-4dce-b807-3d867290e0e9
+
+	measure 'Average Days When Late' = CALCULATE([Average Delay Days], KEEPFILTERS('fact_orders'[Delivery Delay (Days)] > 0))
+		formatString: #,0.00
+		displayFolder: Delivery
+		lineageTag: f8de0ff3-620f-49a5-b2a1-86a2e1c24b4e
+
+	measure 'Orders by Delivery Date' =
+			CALCULATE([Operational Orders],
+			    USERELATIONSHIP('fact_orders'[DeliveryDateKey], 'dim_date'[Date]),
+			    KEEPFILTERS(NOT ISBLANK('fact_orders'[DeliveryDateKey])))
+		formatString: #,0
+		displayFolder: Delivery
+		lineageTag: 90bb1852-8462-4690-af8c-2eb7d72c3f8e
+
+	measure 'On-Time by Delivery Date %' =
+			CALCULATE([On-Time Delivery %],
+			    USERELATIONSHIP('fact_orders'[DeliveryDateKey], 'dim_date'[Date]),
+			    KEEPFILTERS(NOT ISBLANK('fact_orders'[DeliveryDateKey])))
+		formatString: 0.00%
+		displayFolder: Delivery
+		lineageTag: edbe14e8-6330-47fc-a9e0-d92adc8f4373
+
+	measure 'Transportation Cost Total' = CALCULATE(SUM('fact_orders'[Transportation Cost]), KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"))
+		formatString: #,0.000
+		displayFolder: Delivery
+		lineageTag: 429d9cc4-fc0d-4b0f-94f3-d6f24a790eb1
+
+	measure 'Average Transport per Order' = DIVIDE([Transportation Cost Total], [Operational Orders])
+		formatString: #,0.000
+		displayFolder: Delivery
+		lineageTag: 7232429d-ddc1-4302-8db9-a1e1cd13f7c4
+
+	measure 'Transport per Unit' = DIVIDE([Transportation Cost Total], [Units Sold])
+		formatString: #,0.000
+		displayFolder: Delivery
+		lineageTag: 4e9bebd9-29c6-4056-ae02-a5a031cb313d
+
+	measure 'Profit After Transport' = [Gross Profit] - [Transportation Cost Total]
+		formatString: #,0.000
+		displayFolder: Delivery
+		lineageTag: d759dd97-dbbd-4b5a-a5b5-a1753f5b4bc8
+
+	measure 'Breach Orders' = COALESCE(CALCULATE([Operational Orders], KEEPFILTERS('fact_orders'[Is Stockout Risk] = TRUE())), 0)
+		formatString: #,0
+		displayFolder: Inventory
+		lineageTag: e44f711b-d305-4201-af08-cb332d6bd967
+
+	measure 'Reorder Breach Rate %' = DIVIDE([Breach Orders], [Operational Orders])
+		formatString: 0.00%
+		displayFolder: Inventory
+		lineageTag: a4800382-96ad-4ff5-a94e-17bceb7daf0b
+
+	measure 'Products With Breaches' =
+			COALESCE(CALCULATE(DISTINCTCOUNT('fact_orders'[Product ID]),
+			    KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"),
+			    KEEPFILTERS('fact_orders'[Is Stockout Risk] = TRUE())), 0)
+		formatString: #,0
+		displayFolder: Inventory
+		lineageTag: 9cbc45c7-136a-4e6b-a9c6-f6904e2dc35e
+
+	measure 'Average Breach Gap Units' =
+			CALCULATE(AVERAGEX('fact_orders', 'fact_orders'[Reorder Level] - 'fact_orders'[Inventory Quantity]),
+			    KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled"),
+			    KEEPFILTERS('fact_orders'[Is Stockout Risk] = TRUE()))
+		formatString: #,0.00
+		displayFolder: Inventory
+		lineageTag: 71dbb57a-e714-4a92-be32-2444956c4c57
+
+	measure 'High Risk Products' =
+			COALESCE(CALCULATE(DISTINCTCOUNT('dim_product'[Product ID]),
+			    KEEPFILTERS('dim_product'[Risk_Tier] = "High")), 0)
+		formatString: #,0
+		displayFolder: Inventory
+		lineageTag: c679d6bc-ade0-401a-bc5e-f0f647eca15d
+
+	measure 'Product Risk Score' = IF(HASONEVALUE('dim_product'[Product ID]), SELECTEDVALUE('dim_product'[Stockout_Risk_Score]))
+		formatString: 0.0000
+		displayFolder: Inventory
+		lineageTag: d1075bb9-1338-4fea-9a23-e6042766ded6
+
+	measure 'Historical Demand Units' = CALCULATE(SUM('forecast_demand'[Units]), KEEPFILTERS('forecast_demand'[Type] = "Actual"))
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: e39fc998-3a39-4c70-b46c-6d07e8cc49f8
+
+	measure 'Forecast Units' = CALCULATE(SUM('forecast_demand'[Units]), KEEPFILTERS('forecast_demand'[Type] = "Forecast"))
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 70caf2be-6ad8-4b24-88b9-1d389e49e4bc
+
+	measure 'Test Absolute Error' =
+			CALCULATE(SUM('forecast_backtest'[Absolute_Error]),
+			    KEEPFILTERS('forecast_backtest'[Evaluation_Split] = "Final Test"))
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: a495b14a-1c68-4a77-a888-197ed5848eb4
+
+	measure 'Test Actual Units' =
+			CALCULATE(SUM('forecast_backtest'[Actual_Units]),
+			    KEEPFILTERS('forecast_backtest'[Evaluation_Split] = "Final Test"))
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: cf1cebc3-8d69-4133-b655-0810acc52345
+
+	measure 'Test Predicted Units' =
+			CALCULATE(SUM('forecast_backtest'[Predicted_Units]),
+			    KEEPFILTERS('forecast_backtest'[Evaluation_Split] = "Final Test"))
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 0d384309-4bf7-4cb6-8738-a50f4adb5969
+
+	measure 'Forecast WAPE %' = DIVIDE([Test Absolute Error], [Test Actual Units])
+		formatString: 0.00%
+		displayFolder: Forecast
+		lineageTag: eb75fe7a-9cf7-4b16-b2af-51a20f7a7ce6
+
+	measure 'Forecast MAE' =
+			CALCULATE(AVERAGE('forecast_backtest'[Absolute_Error]),
+			    KEEPFILTERS('forecast_backtest'[Evaluation_Split] = "Final Test"))
+		formatString: #,0.00
+		displayFolder: Forecast
+		lineageTag: 7cd1e71a-685c-42b8-98ff-55b7923b62cc
+
+	measure 'Forecast RMSE' =
+			VAR MeanSquaredError =
+			    CALCULATE(AVERAGEX('forecast_backtest', POWER('forecast_backtest'[Absolute_Error], 2)),
+			        KEEPFILTERS('forecast_backtest'[Evaluation_Split] = "Final Test"))
+			RETURN IF(NOT ISBLANK(MeanSquaredError), SQRT(MeanSquaredError))
+		formatString: #,0.00
+		displayFolder: Forecast
+		lineageTag: 974f84a3-ab3a-452f-8988-237ad3e3444e
+
+	measure 'Suppliers With Orders' = DISTINCTCOUNT('fact_orders'[Supplier])
+		formatString: #,0
+		displayFolder: Supplier
+		lineageTag: e15ff06d-5478-4bee-95b3-72916ef12b75
+
+	measure 'Supplier Spend Share %' = DIVIDE([Purchase Spend], CALCULATE([Purchase Spend], ALLSELECTED('dim_supplier'[Supplier])))
+		formatString: 0.00%
+		displayFolder: Supplier
+		lineageTag: dc8311be-c6a9-4420-8ddc-491acbab6398
+
+	measure 'Lead Time Sample SD' =
+			IF([Operational Orders] >= 2,
+			    CALCULATE(STDEV.S('fact_orders'[Lead Time]), KEEPFILTERS('fact_orders'[Order Status] <> "Cancelled")))
+		formatString: #,0.00
+		displayFolder: Supplier
+		lineageTag: 421aff7f-c665-4f0e-9a71-5b2528b8e629
+
+	measure 'Late Order Rate %' = DIVIDE([Delayed Orders], [Operational Orders])
+		formatString: 0.00%
+		displayFolder: Supplier
+		lineageTag: 86d8bf19-f4d6-4c00-8168-bc6d281bf93d
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 0a143ea2-3e33-48d5-9546-8c6440f10e1a
+		summarizeBy: none
+		sourceColumn: Order ID
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: a5cf3f8d-915f-42d3-8faa-9da82e555657
+		summarizeBy: none
+		sourceColumn: Order Date
+
+	column 'Product ID'
+		dataType: string
+		isHidden
+		lineageTag: c89a90dd-58dd-4ebd-8bee-1bfa95b4e16d
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	column 'Product Category'
+		dataType: string
+		isHidden
+		lineageTag: 5a80d54f-1560-4eea-adba-c131df17b498
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column Supplier
+		dataType: string
+		isHidden
+		lineageTag: a2f6a9f6-6b42-46b4-b14a-94b0336f5070
+		summarizeBy: none
+		sourceColumn: Supplier
+
+	column Warehouse
+		dataType: string
+		isHidden
+		lineageTag: 435f09fe-5c17-4585-bb1b-24c714ace667
+		summarizeBy: none
+		sourceColumn: Warehouse
+
+	column 'Inventory Quantity'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9c379060-bdb5-4bea-a986-c6ef467e51c3
+		summarizeBy: none
+		sourceColumn: Inventory Quantity
+
+	column 'Reorder Level'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6fd4b81e-0d32-41d3-8a45-b67e79c414ec
+		summarizeBy: none
+		sourceColumn: Reorder Level
+
+	column 'Lead Time'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0ecb23da-1dce-4f5c-97d7-5cb9c4522d3f
+		summarizeBy: none
+		sourceColumn: Lead Time
+
+	column 'Transportation Cost'
+		dataType: decimal
+		formatString: #,0.000
+		lineageTag: 8878b0f5-645a-44a2-9efb-c41d607ed9d7
+		summarizeBy: none
+		sourceColumn: Transportation Cost
+
+	column 'Delivery Date'
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: aa951d9f-6459-4ea7-9a4f-6f667cc7e239
+		summarizeBy: none
+		sourceColumn: Delivery Date
+
+	column 'Delivery Delay (Days)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 56b80b5e-a05a-4938-9e0c-4302da49e878
+		summarizeBy: none
+		sourceColumn: Delivery Delay (Days)
+
+	column 'Sales Quantity'
+		dataType: int64
+		formatString: #,0
+		lineageTag: cff21a82-e9f1-42bb-9c01-a00e5fb588fd
+		summarizeBy: none
+		sourceColumn: Sales Quantity
+
+	column 'Sales Revenue'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 7fb7aabd-050f-499f-ac94-eec048a7fb32
+		summarizeBy: none
+		sourceColumn: Sales Revenue
+
+	column 'Customer Region'
+		dataType: string
+		lineageTag: 993f6bfc-73cb-4ca9-a632-c9d3c8e9b7a3
+		summarizeBy: none
+		sourceColumn: Customer Region
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: 635ea709-a6cf-49ba-8f73-6e36c40b73e3
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+	column 'Order Status'
+		dataType: string
+		lineageTag: 51c2e77d-36da-44f9-a31b-800a195b841c
+		summarizeBy: none
+		sourceColumn: Order Status
+
+	column 'Purchase Cost'
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: c86b3f7d-d72e-45f8-8519-0990cc684b63
+		summarizeBy: none
+		sourceColumn: Purchase Cost
+
+	column 'Profit Margin'
+		dataType: decimal
+		formatString: 0.00%
+		lineageTag: 8b9bb1e8-a775-4dc4-a687-eec472ca9e59
+		summarizeBy: none
+		sourceColumn: Profit Margin
+
+	column 'Is On-Time'
+		dataType: boolean
+		lineageTag: 404b00b9-4bf0-4670-8d66-8229776b8a7e
+		summarizeBy: none
+		sourceColumn: Is On-Time
+
+	column 'Is Stockout Risk'
+		dataType: boolean
+		lineageTag: e1f5ae74-e5c8-4ed5-9a9f-957dc7bcbcad
+		summarizeBy: none
+		sourceColumn: Is Stockout Risk
+
+	column OrderDateKey
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: b959e9fd-ec3e-47c2-be69-173148578006
+		summarizeBy: none
+		sourceColumn: OrderDateKey
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DeliveryDateKey
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-MM-dd
+		lineageTag: c57afd57-88fa-4d0c-ba48-cd54a9efe494
+		summarizeBy: none
+		sourceColumn: DeliveryDateKey
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_orders = m
+		mode: import
+		source = ControlTower[fact_orders]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

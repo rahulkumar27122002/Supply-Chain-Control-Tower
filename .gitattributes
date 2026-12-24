@@ -1,0 +1,3 @@
+/data/supply_chain_orders.csv text eol=crlf
+/data/powerbi/fact_orders.csv text eol=crlf
+/sql/02_populate_fact_orders.sql text eol=lf

@@ -1,0 +1,141 @@
+table supplier_clustering_metrics
+	lineageTag: 12dbdb2c-66cb-46de-8ba8-9c6709275911
+
+	column K
+		dataType: int64
+		formatString: 0
+		lineageTag: ea14815e-5414-4e6e-894e-03e1b6118a85
+		summarizeBy: none
+		sourceColumn: K
+
+	column Silhouette
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 91194f65-c690-4875-8fa9-8d5def9617e5
+		summarizeBy: none
+		sourceColumn: Silhouette
+
+	column Davies_Bouldin
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 5ade0c2e-7731-4d40-b72b-4b03ed1cd041
+		summarizeBy: none
+		sourceColumn: Davies_Bouldin
+
+	column Calinski_Harabasz
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 49cded58-20ba-4805-9ae2-bab8c5248def
+		summarizeBy: none
+		sourceColumn: Calinski_Harabasz
+
+	column Cluster_Sizes
+		dataType: string
+		lineageTag: 060644b0-16bc-4e94-9973-930b6164a2be
+		summarizeBy: none
+		sourceColumn: Cluster_Sizes
+
+	column Min_Size
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2012bd83-123e-4d5b-ab27-ed06556ce295
+		summarizeBy: none
+		sourceColumn: Min_Size
+
+	column Negative_Silhouettes
+		dataType: int64
+		formatString: #,0
+		lineageTag: 6ce0d4b6-1748-4552-9aeb-92f8201347d4
+		summarizeBy: none
+		sourceColumn: Negative_Silhouettes
+
+	column Seed_ARI_Mean
+		dataType: double
+		formatString: 0.0000
+		lineageTag: da99478b-adae-4bc9-bf59-db7523224cdb
+		summarizeBy: none
+		sourceColumn: Seed_ARI_Mean
+
+	column Seed_ARI_Min
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 45ab2c7b-11b9-4db7-bd06-aa5e2737d06d
+		summarizeBy: none
+		sourceColumn: Seed_ARI_Min
+
+	column Resample_ARI_Mean
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 82e43d4d-f973-4a40-82d8-80178a0abdd6
+		summarizeBy: none
+		sourceColumn: Resample_ARI_Mean
+
+	column Resample_ARI_Min
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 732dac09-9c2c-4c67-9adf-0e9195ec0c07
+		summarizeBy: none
+		sourceColumn: Resample_ARI_Min
+
+	column Feature_Removal_ARI_Mean
+		dataType: double
+		formatString: 0.0000
+		lineageTag: ea26ea3e-21a7-4ebe-a8d8-c065bd8536e0
+		summarizeBy: none
+		sourceColumn: Feature_Removal_ARI_Mean
+
+	column ARI_Without_On_Time_Rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 0e0f3500-b102-4f8c-9703-88019f37b320
+		summarizeBy: none
+		sourceColumn: ARI_Without_On_Time_Rate
+
+	column ARI_Without_Avg_Lead_Time
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 9ae2abdb-32dc-49eb-b984-4ddfb64a9c9d
+		summarizeBy: none
+		sourceColumn: ARI_Without_Avg_Lead_Time
+
+	column ARI_Without_Lead_Time_SD
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 7f7e2ab4-b555-4a69-bba4-8ea561bfeddb
+		summarizeBy: none
+		sourceColumn: ARI_Without_Lead_Time_SD
+
+	column Selected
+		dataType: boolean
+		lineageTag: e166971c-fe70-47ae-a9ac-cab341e1fdcc
+		summarizeBy: none
+		sourceColumn: Selected
+
+	column Features
+		dataType: string
+		lineageTag: 2b4567a5-09b9-4867-8689-5b7842f9d54e
+		summarizeBy: none
+		sourceColumn: Features
+
+	column Seed
+		dataType: int64
+		formatString: #,0
+		lineageTag: 74ab0c33-df66-4dc6-991f-65aaba0e92a3
+		summarizeBy: none
+		sourceColumn: Seed
+
+	column Initializations
+		dataType: int64
+		formatString: #,0
+		lineageTag: b377fa88-8263-4116-a0cf-2fe8b491a5bd
+		summarizeBy: none
+		sourceColumn: Initializations
+
+	partition supplier_clustering_metrics = m
+		mode: import
+		source = ControlTower[supplier_clustering_metrics]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,36 @@
+table stockout_feature_importance
+	lineageTag: 613eb4a1-cd51-41dd-9fcd-de6c6c01583e
+
+	column Model
+		dataType: string
+		lineageTag: 47130092-0ce9-483c-bf05-67524e4ddc43
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Feature
+		dataType: string
+		lineageTag: 4ac60b5f-8cff-4b51-a36f-cd782eac86ff
+		summarizeBy: none
+		sourceColumn: Feature
+
+	column Importance
+		dataType: double
+		formatString: 0.0000
+		lineageTag: a5575ec9-dfab-4034-8714-d8054ff5b87f
+		summarizeBy: none
+		sourceColumn: Importance
+
+	column Method
+		dataType: string
+		lineageTag: f1a522a9-1ed0-48b2-a406-9d21edee17be
+		summarizeBy: none
+		sourceColumn: Method
+
+	partition stockout_feature_importance = m
+		mode: import
+		source = ControlTower[stockout_feature_importance]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["dim_date","dim_product","dim_supplier","dim_warehouse","fact_orders","forecast_backtest","forecast_demand","forecast_metrics","stockout_backtest","stockout_feature_importance","stockout_model_metrics","supplier_cluster_profiles","supplier_clustering_metrics","DimCategory","DimMonth","DataFolder","ControlTower","kpi_monthly_summary","kpi_supplier_performance"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table dim_product
+ref table dim_supplier
+ref table dim_warehouse
+ref table fact_orders
+ref table forecast_backtest
+ref table forecast_demand
+ref table forecast_metrics
+ref table stockout_backtest
+ref table stockout_feature_importance
+ref table stockout_model_metrics
+ref table supplier_cluster_profiles
+ref table supplier_clustering_metrics
+ref table DimCategory
+ref table DimMonth
+

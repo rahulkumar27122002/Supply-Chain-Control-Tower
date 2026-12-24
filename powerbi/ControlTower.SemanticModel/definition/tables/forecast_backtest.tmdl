@@ -1,0 +1,87 @@
+table forecast_backtest
+	lineageTag: 1114171e-4137-4021-8ab4-83add6a26d89
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: ed8554e1-e7b3-4863-9fdf-382de44a0b30
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column Forecast_Origin
+		dataType: string
+		lineageTag: bf3b6988-aff1-411f-ae9b-65d54024aa12
+		summarizeBy: none
+		sourceColumn: Forecast_Origin
+
+	column YearMonth
+		dataType: string
+		lineageTag: c7fa2f5c-f03d-44a9-9ed2-70a888dde606
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column Horizon
+		dataType: int64
+		formatString: #,0
+		lineageTag: 62d67002-0bf7-495b-ac22-bd675db8acf9
+		summarizeBy: none
+		sourceColumn: Horizon
+
+	column Model
+		dataType: string
+		lineageTag: 5e0905c4-46e8-47f2-b5f0-2f427e8617ae
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Actual_Units
+		dataType: int64
+		formatString: #,0
+		lineageTag: d00dfdfd-cd70-4d8f-ad1b-276e7406e18b
+		summarizeBy: none
+		sourceColumn: Actual_Units
+
+	column Predicted_Units
+		dataType: int64
+		formatString: #,0
+		lineageTag: a04cedda-2979-4c81-b457-bc55577b308f
+		summarizeBy: none
+		sourceColumn: Predicted_Units
+
+	column Absolute_Error
+		dataType: int64
+		formatString: #,0
+		lineageTag: afe87442-1c34-44c5-b92f-75ccafdbe756
+		summarizeBy: none
+		sourceColumn: Absolute_Error
+
+	column Evaluation_Split
+		dataType: string
+		lineageTag: 34a57952-de47-49a7-95e5-7dbe76e590ca
+		summarizeBy: none
+		sourceColumn: Evaluation_Split
+
+	column MonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 091f9ef9-d770-4b47-841e-9c9a3a26178c
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ForecastOriginStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: b74319fe-8a04-4fc4-a299-67f76da2ef67
+		summarizeBy: none
+		sourceColumn: ForecastOriginStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition forecast_backtest = m
+		mode: import
+		source = ControlTower[forecast_backtest]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

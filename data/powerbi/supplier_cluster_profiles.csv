@@ -1,0 +1,3 @@
+Cluster,Performance_Tier,Supplier_Count,Orders,On_Time_Rate,Avg_Lead_Time,Cancelled_Rate,Total_Purchase_Cost,Avg_Transportation_Cost,Pooled_Lead_Time_SD,Avg_Late_Delay,Mean_Supplier_Lead_Time_SD,Spend_Pct
+0,"Longer lead times, higher variability within suppliers, lower on-time rate",8,4392,0.5434068512435476,21.037306428906618,0.02959927140255009,17948072.04,330.4685065696856,5.902975758576131,3.0046248715313464,3.2700107675237247,51.04641376399646
+1,"Shorter lead times, lower variability within suppliers, higher on-time rate",9,4608,0.5850279329608938,16.44,0.028862847222222224,17212227.61,258.50492178770946,7.091878031859766,2.243941841680129,2.377491419909183,48.95358623600354

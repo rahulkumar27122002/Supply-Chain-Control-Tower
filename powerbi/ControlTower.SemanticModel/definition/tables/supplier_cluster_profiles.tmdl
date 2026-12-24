@@ -1,0 +1,101 @@
+table supplier_cluster_profiles
+	lineageTag: 9873a120-f0f9-4fb5-a387-287173ad0b2b
+
+	column Cluster
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e207b1b-e16f-4344-9a15-46d8bd499af8
+		summarizeBy: none
+		sourceColumn: Cluster
+
+	column Performance_Tier
+		dataType: string
+		lineageTag: 142a181f-32e0-491d-b0f9-1dbea111b3e4
+		summarizeBy: none
+		sourceColumn: Performance_Tier
+
+	column Supplier_Count
+		dataType: int64
+		formatString: #,0
+		lineageTag: 75d27eb3-4f48-4ade-9389-78f5c8a15fa5
+		summarizeBy: none
+		sourceColumn: Supplier_Count
+
+	column Orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4a33b105-cb27-4a51-8cef-d38ce6982dc0
+		summarizeBy: none
+		sourceColumn: Orders
+
+	column On_Time_Rate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 08816ae9-e166-4e78-a35e-ff6a1199dd58
+		summarizeBy: none
+		sourceColumn: On_Time_Rate
+
+	column Avg_Lead_Time
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 511f1b65-055b-4ec3-bf53-1e61e2969e9b
+		summarizeBy: none
+		sourceColumn: Avg_Lead_Time
+
+	column Cancelled_Rate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 0940a6c8-eef8-40e9-98d0-bf2b5ec35c49
+		summarizeBy: none
+		sourceColumn: Cancelled_Rate
+
+	column Total_Purchase_Cost
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: ee36b3cd-5163-41d0-85e0-51ffe163fa68
+		summarizeBy: none
+		sourceColumn: Total_Purchase_Cost
+
+	column Avg_Transportation_Cost
+		dataType: double
+		formatString: 0.0000
+		lineageTag: af213eb1-0a0d-4682-bd89-b644ad0b778d
+		summarizeBy: none
+		sourceColumn: Avg_Transportation_Cost
+
+	column Pooled_Lead_Time_SD
+		dataType: double
+		formatString: 0.0000
+		lineageTag: c3b4afe8-5a4f-4bfc-b299-ffa0880f7421
+		summarizeBy: none
+		sourceColumn: Pooled_Lead_Time_SD
+
+	column Avg_Late_Delay
+		dataType: double
+		formatString: 0.0000
+		lineageTag: db4e4379-fb61-45a2-9d81-916bc1d636a5
+		summarizeBy: none
+		sourceColumn: Avg_Late_Delay
+
+	column Mean_Supplier_Lead_Time_SD
+		dataType: double
+		formatString: 0.0000
+		lineageTag: ae9a625a-6609-476b-81a0-e4dd01c5eef3
+		summarizeBy: none
+		sourceColumn: Mean_Supplier_Lead_Time_SD
+
+	column Spend_Pct
+		dataType: double
+		formatString: 0.00%
+		lineageTag: f2c5773c-6cdb-45dd-9e54-74e4609c4aa8
+		summarizeBy: none
+		sourceColumn: Spend_Pct
+
+	partition supplier_cluster_profiles = m
+		mode: import
+		source = ControlTower[supplier_cluster_profiles]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

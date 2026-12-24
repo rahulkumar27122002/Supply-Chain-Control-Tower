@@ -1,0 +1,202 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1402.5218480435576,
+            "y": 245.07458699522351
+          },
+          "nodeIndex": "dim_date",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 829.73160711726655,
+            "y": 209.43103448684707
+          },
+          "nodeIndex": "dim_product",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1166.0178455986234,
+            "y": 41.191947946697837
+          },
+          "nodeIndex": "dim_supplier",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1402.5464501384281,
+            "y": 612.74241243686163
+          },
+          "nodeIndex": "dim_warehouse",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 355.75067123600365,
+            "y": 250.45509310985676
+          },
+          "nodeIndex": "DimCategory",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 244.33092002468288,
+            "y": 758.03212777263
+          },
+          "nodeIndex": "DimMonth",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1115.5020056175244,
+            "y": 307.93654053138124
+          },
+          "nodeIndex": "fact_orders",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.97226172388764,
+            "y": 405.85977318779373
+          },
+          "nodeIndex": "forecast_backtest",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 458.96330068404808
+          },
+          "nodeIndex": "forecast_demand",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 167.6866099736128,
+            "y": -50
+          },
+          "nodeIndex": "forecast_metrics",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 623.05872047026912,
+            "y": 559.14607731115518
+          },
+          "nodeIndex": "stockout_backtest",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1636.5464501384281,
+            "y": 380.016063886315
+          },
+          "nodeIndex": "stockout_feature_importance",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1920.5464501384281,
+            "y": 318.016063886315
+          },
+          "nodeIndex": "stockout_model_metrics",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2204.5464501384281,
+            "y": 318.016063886315
+          },
+          "nodeIndex": "supplier_cluster_profiles",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2488.5464501384281,
+            "y": 318.016063886315
+          },
+          "nodeIndex": "supplier_clustering_metrics",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

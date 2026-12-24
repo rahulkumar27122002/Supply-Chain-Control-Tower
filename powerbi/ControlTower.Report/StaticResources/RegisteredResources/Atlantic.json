@@ -1,0 +1,39 @@
+{
+  "name": "Control Tower | Atlantic",
+  "dataColors": [
+    "#15558A",
+    "#08796D",
+    "#AC580A",
+    "#76529C",
+    "#B83F50",
+    "#46708A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#142D42",
+  "tableAccent": "#08796D",
+  "good": "#08796D",
+  "neutral": "#AC580A",
+  "bad": "#B82F43",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#142D42"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#142D42"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#334E63"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#15558A"
+    }
+  }
+}

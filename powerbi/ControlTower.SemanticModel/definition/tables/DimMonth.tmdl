@@ -1,0 +1,27 @@
+table DimMonth
+	lineageTag: e98854e9-9d4b-4c0f-9747-508ad33d4249
+
+	column MonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 10917962-09af-44e3-a62e-fa755f47c510
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column YearMonth
+		dataType: string
+		lineageTag: 8ac99856-d30e-4213-be28-72d5ce513da6
+		summarizeBy: none
+		sourceColumn: YearMonth
+		sortByColumn: MonthStart
+
+	partition DimMonth = m
+		mode: import
+		source = ControlTower[DimMonth]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

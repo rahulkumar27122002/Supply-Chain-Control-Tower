@@ -1,0 +1,45 @@
+table forecast_demand
+	lineageTag: c13b8c77-fe56-4bd4-bf68-ce1bac368ac3
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: 26d8de07-1a08-4394-8de3-383422e5140d
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column YearMonth
+		dataType: string
+		lineageTag: 69e0c3b7-e330-4643-9ec3-03460965445a
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column Units
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1f62b496-0490-4c62-9c71-8f857c1c3f2c
+		summarizeBy: none
+		sourceColumn: Units
+
+	column Type
+		dataType: string
+		lineageTag: 34d564b7-7f8e-4468-bf9c-8c7399baf596
+		summarizeBy: none
+		sourceColumn: Type
+
+	column MonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 5861cf19-f3ef-4c75-ad8f-237dbd680d01
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition forecast_demand = m
+		mode: import
+		source = ControlTower[forecast_demand]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

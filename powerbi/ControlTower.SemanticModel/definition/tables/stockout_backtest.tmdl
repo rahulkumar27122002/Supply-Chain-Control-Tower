@@ -1,0 +1,114 @@
+table stockout_backtest
+	lineageTag: 682923d6-4c23-401f-a5a3-7531ea3de04b
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: a8eb283d-441d-4bf9-80be-8b0dc5794891
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: 4f530475-164c-4c5f-a8f4-68cf9fb17d04
+		summarizeBy: none
+		sourceColumn: Product Category
+
+	column Prediction_Origin
+		dataType: string
+		lineageTag: 352be69c-e322-4175-a3b6-3283a06e9c80
+		summarizeBy: none
+		sourceColumn: Prediction_Origin
+
+	column Prediction_Month
+		dataType: string
+		lineageTag: 438381d1-920b-4d1f-8a32-ca6f10dc20a4
+		summarizeBy: none
+		sourceColumn: Prediction_Month
+
+	column Actual_Breach
+		dataType: int64
+		formatString: #,0
+		lineageTag: 064e0ccb-5ea9-4403-a386-f9a7090078f4
+		summarizeBy: none
+		sourceColumn: Actual_Breach
+
+	column Last_Delivery
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 9590a081-7708-4546-b05c-9eb2c784b75b
+		summarizeBy: none
+		sourceColumn: Last_Delivery
+
+	column Model
+		dataType: string
+		lineageTag: 2d3c318a-4683-4194-b611-2e93587d7d72
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Evaluation_Split
+		dataType: string
+		lineageTag: d7eec49d-d6f7-485b-a449-26bda9fe5fe7
+		summarizeBy: none
+		sourceColumn: Evaluation_Split
+
+	column Score
+		dataType: double
+		formatString: 0.0000
+		lineageTag: c72fd6b7-c008-4c60-8cf0-bb7491bf3f3a
+		summarizeBy: none
+		sourceColumn: Score
+
+	column Training_Rows
+		dataType: int64
+		formatString: #,0
+		lineageTag: 75b0f5c1-4c9d-41d2-8239-6917d916f617
+		summarizeBy: none
+		sourceColumn: Training_Rows
+
+	column Latest_Training_Delivery
+		dataType: dateTime
+		formatString: yyyy-MM-dd HH:mm:ss
+		lineageTag: 998c9751-1410-4502-bcdc-1d556eb86c0e
+		summarizeBy: none
+		sourceColumn: Latest_Training_Delivery
+
+	column Threshold
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 7b008d8f-e851-4832-9b27-11f6a32c38a0
+		summarizeBy: none
+		sourceColumn: Threshold
+
+	column Predicted_Breach
+		dataType: int64
+		formatString: #,0
+		lineageTag: 585a3873-b756-4a41-9766-62b98480d06d
+		summarizeBy: none
+		sourceColumn: Predicted_Breach
+
+	column PredictionMonthStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: e8173049-3e3b-4bd5-8ebd-a748e68da104
+		summarizeBy: none
+		sourceColumn: PredictionMonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PredictionOriginStart
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 82431b65-9f2d-4e18-963a-287b178626bd
+		summarizeBy: none
+		sourceColumn: PredictionOriginStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition stockout_backtest = m
+		mode: import
+		source = ControlTower[stockout_backtest]
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
